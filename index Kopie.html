@@ -725,7 +725,7 @@ function openDlg(termin){
 function closeDlg(){ $("dlg").classList.remove("open"); }
 document.addEventListener("click", e=>{
   const a = e.target.closest("[data-anfrage]"); if(!a) return;
-  e.preventDefault(); openDlg(a.dataset.termin);
+  e.preventDefault(); window.open("https://traumapaedagogik-doehler.de/kontakt/", "_blank", "noopener");
 });
 $("dlgClose").onclick = closeDlg;
 $("dlg").addEventListener("click", e=>{ if(e.target.id==="dlg") closeDlg(); });
