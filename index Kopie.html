@@ -705,7 +705,7 @@ $("exBtn").onclick = ()=>{
 // ---- Anfrage ----
 function contactHtml(){
   const parts = [];
-  if(KONTAKT.email) parts.push(`E-Mail: <a href="mailto:${KONTAKT.email}">${KONTAKT.email}</a>`);
+  if(KONTAKT.email) parts.push(`E-Mail: ${KONTAKT.email}`);
   if(KONTAKT.telefon) parts.push(`Telefon: <a href="tel:${KONTAKT.telefon.replace(/[^+\d]/g,"")}">${KONTAKT.telefon}</a>`);
   parts.push(`Web: <a href="${KONTAKT.web}" target="_blank" rel="noopener">${KONTAKT.web.replace(/^https?:\/\/|\/$/g,"")}</a>`);
   return parts.join(" · ");
